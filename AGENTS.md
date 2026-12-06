@@ -170,3 +170,31 @@ one's.
 
 Sensitive: plain `git push origin main` (owner's instruction in chat, 2026-11-27). No force
 push, no history rewrite, no secrets.
+
+## [2026-12-07 01:00 EET] — CodeBuddy, owner-directed portfolio sync
+
+STATUS: SIGN-IN
+
+Task: Owner instruction (2026-12-07 chat): add the newly public Helix-CX repository to the Helix-Solutions front door and bring the repository count and index in line with the live account.
+
+Touched (planned): `README.md` (intro, portfolio table, count 15→16); `helix-solutions/index.html` (repo tiles and count line); `AGENTS.md` (this entry and the sign-out).
+
+Why: Helix-CX is public and missing from this site, and the company page still said "Thirteen repositories as of 22 November 2026" while the account now has seventeen public repositories.
+
+Verification: Planned — `python3 .github/scripts/validate_site.py` and the root-document gate; confirm the tile count and the README table agree.
+
+Sensitive: `git push origin main` (owner's instruction, 2026-12-07). No force push, no history rewrite, no secrets.
+
+## [2026-12-07 01:05 EET] — CodeBuddy, owner-directed portfolio sync
+
+STATUS: SIGN-OUT (landing complete)
+
+Task: Same as the 01:00 sign-in. Done.
+
+Touched: `README.md`; `helix-solutions/index.html`; `AGENTS.md` (sign-in back-fill and this sign-out). No code, no build, no route changes.
+
+Verification: `python3 .github/scripts/validate_site.py` → all pages branded, `<div>` tags balanced, local assets resolve; root-document gate and self-test pass. README lists 16 repos plus this site; the company page tiles cover the same set.
+
+Left undone: nothing failing. The older `cockpit/` repo-map gap in GOVERNANCE.md section 1 is unchanged and still belongs to a repo-map landing.
+
+Sensitive: `git push origin main` (owner's instruction, 2026-12-07). No force push, no history rewrite, no secrets.

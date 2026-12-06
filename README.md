@@ -11,7 +11,7 @@
   <img src="https://img.shields.io/badge/licence-MIT-6cf" alt="MIT licence">
 </p>
 
-**The operations core, built to be owned.** Helix Solutions is the independent developer profile behind [Helix Codex](https://github.com/Hatemshalaby15071979/Helix-Codex) — governed operations software that runs on your hardware. Built by [Hatem Shalaby](https://github.com/Hatemshalaby15071979), an independent developer with a contact-centre operations and AI-implementation background, focused on WFM and CX transformation. No company, no team, no client: one owner, one public portfolio.
+**The operations core, built to be owned.** Helix Solutions is the independent developer profile behind [Helix Codex](https://github.com/Hatemshalaby15071979/Helix-Codex) and [Helix-CX](https://github.com/Hatemshalaby15071979/Helix-CX) — governed operations software that runs on your hardware. Built by [Hatem Shalaby](https://github.com/Hatemshalaby15071979), an independent developer with a contact-centre operations and AI-implementation background, focused on WFM and CX transformation. No company, no team, no client: one owner, one public portfolio.
 
 > Code is open. Data stays with you. A human is always in charge.
 
@@ -63,11 +63,12 @@ Two short films from the founder. The previews below play automatically and loop
 
 ## The portfolio
 
-Everything is connected and synchronised under one canonical Helix Solutions mark. Fifteen public repositories, plus this site.
+Everything is connected and synchronised under one canonical Helix Solutions mark. Sixteen public repositories, plus this site.
 
 | Repository | What it does |
 |---|---|
 | [Helix-Codex](https://github.com/Hatemshalaby15071979/Helix-Codex) | Master project — governed operations core: six engines, nine AI roles, fail-closed by design |
+| [Helix-CX](https://github.com/Hatemshalaby15071979/Helix-CX) | Bilingual Arabic/English contact-centre copilot: cited answers, human approval, tenant isolation in PostgreSQL |
 | [Assay](https://github.com/Hatemshalaby15071979/Assay) | Offline sheet checks with a hash-chained report pack and a named human for every judgement call |
 | [Mannschaft](https://github.com/Hatemshalaby15071979/Mannschaft) | Listening-first German learning for A1–C2, local only, built for one learner |
 | [SigmaHelix-OS](https://github.com/Hatemshalaby15071979/SigmaHelix-OS) | A personal operating system on your own machine — tasks, notes, projects and calendar |
