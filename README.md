@@ -1,8 +1,10 @@
 <div align="center">
-  <img src="assets/helix-solutions-logo.png" alt="Helix Solutions" width="160" height="160">
+  <img src="https://raw.githubusercontent.com/Hatemshalaby15071979/Helix-Solutions/main/assets/helix-solutions-logo.png" alt="Helix Solutions" width="72" height="72" style="margin-bottom:0.5rem">
 </div>
 
 <h1 align="center">Helix Solutions</h1>
+
+<p align="center"><em>by Helix Solutions</em></p>
 
 <p align="center">
   <a href="https://github.com/Hatemshalaby15071979/Helix-Solutions/actions/workflows/ci.yml"><img src="https://github.com/Hatemshalaby15071979/Helix-Solutions/actions/workflows/ci.yml/badge.svg" alt="CI"></a>

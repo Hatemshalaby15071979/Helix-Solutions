@@ -198,3 +198,23 @@ Verification: `python3 .github/scripts/validate_site.py` → all pages branded, 
 Left undone: nothing failing. The older `cockpit/` repo-map gap in GOVERNANCE.md section 1 is unchanged and still belongs to a repo-map landing.
 
 Sensitive: `git push origin main` (owner's instruction, 2026-12-07). No force push, no history rewrite, no secrets.
+
+## [2026-12-09 00:35 EET] — Seaglass Alpha Free
+STATUS: PHASE-END (safe canonical masthead alignment; session may continue)
+
+Task: Workspace-wide shared README/logo/brand alignment. Apply only canonical masthead
+changes; no conflicting project-specific invariant or README section rewrite.
+Touched: `README.md`; `AGENTS.md`. `README.md` logo source replaced local `assets/
+helix-solutions-logo.png` with canonical raw `Helix-Solutions/main/assets/
+helix-solutions-logo.png`; canonical size + margin; insert `*by Helix Solutions*` after
+title. No logo asset deleted. Original local `assets/helix-solutions-logo.png` retained.
+Why: canonical `Repos_Readmes/governance-canonical/README-STYLE.md`; one source image;
+one Helix Solutions mark; `by Helix Solutions`; no second logo. Local source asset kept
+for offline/repo tooling. No secrets.
+Verification: run `python3 .github/scripts/validate_site.py`; `python3
+.github/scripts/check_root_docs.py` + `--self-test`; `git diff --check`; inspect diff;
+commit + plain `git push origin main`; remote-default readme-sync verify. No claim full
+P3 canonical matching.
+Left undone: required house-section restructuring; other repo conflicts; no full
+production claim. Pre-existing work preserved. Sensitive: owner-authorised commit +
+plain push; no force/rewrite/delete.
