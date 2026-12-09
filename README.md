@@ -37,6 +37,21 @@ This repository is the **master website** — the single front door for the foun
 ```bash
 python3 -m http.server 8000
 # open http://127.0.0.1:8000/helix-solutions/
+
+<!-- badges:start -->
+
+[![CI](https://github.com/Hatemshalaby15071979/Helix-Solutions/actions/workflows/CI/badge.svg)](https://github.com/Hatemshalaby15071979/Helix-Solutions/actions)
+![licence](https://img.shields.io/badge/licence-MIT-blue)
+[![last commit](https://img.shields.io/github/last-commit/Hatemshalaby15071979/Helix-Solutions)](https://github.com/Hatemshalaby15071979/Helix-Solutions/commits/main)
+![status](https://img.shields.io/badge/ci-success-brightgreen?label=success%20(2026-12-08))
+
+*Measured 2026-12-10 — CI **success**; head `862296a` (2026-12-08); HTML.*
+
+<!-- No static test or coverage count is shown here: a frozen
+     number decays silently. Run the suite for a current figure;
+     the CI badge above is the live status. -->
+<!-- badges:end -->
+
 ```
 
 No dependencies. `node_modules/` (Puppeteer, used only for offline screenshot tooling) is intentionally not committed.
