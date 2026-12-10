@@ -1,23 +1,47 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Hatemshalaby15071979/Helix-Solutions/main/assets/helix-solutions-logo.png" alt="Helix Solutions" width="72" height="72" style="margin-bottom:0.5rem">
+
+<img src="https://raw.githubusercontent.com/Hatemshalaby15071979/Helix-Solutions/main/assets/helix-solutions-logo.png"
+     alt="Helix Solutions" width="72" height="72" style="margin-bottom:0.5rem">
+
+# Helix Solutions
+
+**The operations core, built to be owned.**
+
+*the software company behind every repository on this account*
+
 </div>
 
-<h1 align="center">Helix Solutions</h1>
+<!-- badges:start -->
 
-<p align="center"><em>by Helix Solutions</em></p>
+[![CI](https://github.com/Hatemshalaby15071979/Helix-Solutions/actions/workflows/pages.yml/badge.svg)](https://github.com/Hatemshalaby15071979/Helix-Solutions/actions)
+![licence](https://img.shields.io/badge/licence-MIT-blue)
+[![last commit](https://img.shields.io/github/last-commit/Hatemshalaby15071979/Helix-Solutions)](https://github.com/Hatemshalaby15071979/Helix-Solutions/commits/main)
+![status](https://img.shields.io/badge/ci-success-brightgreen?label=success%20(2026-12-09))
 
-<p align="center">
-  <a href="https://github.com/Hatemshalaby15071979/Helix-Solutions/actions/workflows/ci.yml"><img src="https://github.com/Hatemshalaby15071979/Helix-Solutions/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-  <a href="https://github.com/Hatemshalaby15071979/Helix-Solutions/actions/workflows/pages.yml"><img src="https://github.com/Hatemshalaby15071979/Helix-Solutions/actions/workflows/pages.yml/badge.svg" alt="Pages"></a>
-  <img src="https://img.shields.io/badge/site-static%20HTML%2FCSS%2FJS-0b7" alt="Static site">
-  <img src="https://img.shields.io/badge/licence-MIT-6cf" alt="MIT licence">
-</p>
+*Measured 2026-12-10 — CI **success**; head `e91e07c` (2026-12-09); HTML.*
 
-**The operations core, built to be owned.** Helix Solutions is the independent developer profile behind [Helix Codex](https://github.com/Hatemshalaby15071979/Helix-Codex) and [Helix-CX](https://github.com/Hatemshalaby15071979/Helix-CX) — governed operations software that runs on your hardware. Built by [Hatem Shalaby](https://github.com/Hatemshalaby15071979), an independent developer with a contact-centre operations and AI-implementation background, focused on WFM and CX transformation. No company, no team, no client: one owner, one public portfolio.
+<!-- No static test or coverage count is shown here: a frozen
+     number decays silently. Run the suite for a current figure;
+     the CI badge above is the live status. -->
+<!-- badges:end -->
+
+## What this is and why it's here
+
+Helix Solutions is the software company Hatem Shalaby built to own every
+project on this account: one owner, no outside team, no clients — every
+repository carries the same Helix mark, states the same principles, and points
+back here. The products are governed operations software that runs on your
+hardware, built on a contact-centre operations and AI-implementation
+background with a focus on WFM and CX transformation.
 
 > Code is open. Data stays with you. A human is always in charge.
 
-This repository is the **master website** — the single front door for the founder's history, products, apps and dashboards. It is a dependency-free static site: plain HTML, CSS and vanilla JavaScript. No build step is required to preview it locally.
+It exists so the brand and the claims stay identical everywhere — the same
+logo, the same words, and the same evidence standard on every repository,
+instead of a forked story per repo. This repository is also the **master
+website**: the single front door for the founder's history, products, apps and
+dashboards. It is a dependency-free static site — plain HTML, CSS and vanilla
+JavaScript; no build step is required to preview it locally.
 
 ---
 
@@ -43,33 +67,6 @@ python3 -m http.server 8000
 No dependencies. `node_modules/` (Puppeteer, used only for offline screenshot tooling) is intentionally not committed.
 
 ---
-
-
-
-<!-- badges:start -->
-
-[![CI](https://github.com/Hatemshalaby15071979/Helix-Solutions/actions/workflows/pages.yml/badge.svg)](https://github.com/Hatemshalaby15071979/Helix-Solutions/actions)
-![licence](https://img.shields.io/badge/licence-MIT-blue)
-[![last commit](https://img.shields.io/github/last-commit/Hatemshalaby15071979/Helix-Solutions)](https://github.com/Hatemshalaby15071979/Helix-Solutions/commits/main)
-![status](https://img.shields.io/badge/ci-success-brightgreen?label=success%20(2026-12-09))
-
-*Measured 2026-12-10 — CI **success**; head `e91e07c` (2026-12-09); HTML.*
-
-<!-- No static test or coverage count is shown here: a frozen
-     number decays silently. Run the suite for a current figure;
-     the CI badge above is the live status. -->
-<!-- badges:end -->
-
-## What this is and why it's here
-
-Helix Solutions is the brand hub for Hatem Shalaby's portfolio: one canonical
-Helix mark, two short films that explain the working method, and the public
-index of the repositories. Every repository links back here for the mark and
-the story, and this repository publishes none of the products themselves.
-
-It exists so the brand and the claims stay identical everywhere — the same
-logo, the same words, and the same evidence standard on every repository,
-instead of a forked story per repo.
 
 ## Films
 
@@ -114,8 +111,6 @@ Everything is connected and synchronised under one canonical Helix Solutions mar
 | [Helix-Matrix](https://github.com/Hatemshalaby15071979/Helix-Matrix) | Standalone day-OS reference matrix mapping floor symptoms to governed systems |
 | [Hatemshalaby15071979](https://github.com/Hatemshalaby15071979/Hatemshalaby15071979) | Profile and portfolio front door — founder history and the public index |
 
-The README snapshots of every repository are rendered to PDF and kept in sync in [Repos_Readmes](https://github.com/Hatemshalaby15071979) (local hub).
-
 ---
 
 ## CI/CD
@@ -131,6 +126,11 @@ One canonical mark — [`assets/helix-solutions-logo.png`](assets/helix-solution
 
 ---
 
-## Licence
+## Licence & contact
 
-MIT. See [LICENSE](LICENSE). The founder's name and the Helix Solutions identity are retained in all pages and provenance notes.
+MIT; see [LICENSE](LICENSE). The founder's name and the Helix Solutions
+identity are retained in all pages and provenance notes.
+
+**Hatem Shalaby** — [hatemismail2011@gmail.com](mailto:hatemismail2011@gmail.com) ·
+[LinkedIn: Hatem Shalaby](https://www.linkedin.com/in/hatem-shalaby-202902127/) ·
+[github.com/Hatemshalaby15071979](https://github.com/Hatemshalaby15071979)
