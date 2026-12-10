@@ -60,6 +60,17 @@ No dependencies. `node_modules/` (Puppeteer, used only for offline screenshot to
      the CI badge above is the live status. -->
 <!-- badges:end -->
 
+## What this is and why it's here
+
+Helix Solutions is the brand hub for Hatem Shalaby's portfolio: one canonical
+Helix mark, two short films that explain the working method, and the public
+index of the repositories. Every repository links back here for the mark and
+the story, and this repository publishes none of the products themselves.
+
+It exists so the brand and the claims stay identical everywhere — the same
+logo, the same words, and the same evidence standard on every repository,
+instead of a forked story per repo.
+
 ## Films
 
 Two short films from the founder. The previews below play automatically and loop; click a preview (or its link) to watch the full film with sound.
